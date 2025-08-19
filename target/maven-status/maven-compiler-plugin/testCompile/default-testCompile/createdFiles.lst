@@ -1,0 +1,9 @@
+com\inetbanking\pageObjects\LoginPage.class
+com\inetbanking\testCases\BaseClass.class
+com\inetbanking\utilities\XLUtils.class
+com\inetbanking\testCases\LoginDDT.class
+com\inetbanking\testCases\AddCustomerTest.class
+com\inetbanking\pageObjects\AddCustomerPage.class
+com\inetbanking\utilities\ReadConfig.class
+com\inetbanking\testCases\LoginTest.class
+com\inetbanking\utilities\Reporting.class

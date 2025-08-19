@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <!-- Report Title -->
+        <reportName>Automation Test Report</reportName>
+        <documentTitle>Test Execution Report</documentTitle>
+
+        <!-- Theme: standard or dark -->
+        <theme>standard</theme>
+
+        <!-- Encoding -->
+        <encoding>utf-8</encoding>
+
+        <!-- Timeline -->
+        <timelineEnabled>true</timelineEnabled>
+
+        <!-- Date/Time format -->
+        <timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+
+        <!-- Chart location: top or bottom -->
+        <chartLocation>top</chartLocation>
+
+        <!-- CSS Customization -->
+        <css>
+            body {
+                font-family: Arial, sans-serif;
+            }
+        </css>
+
+        <!-- JavaScript Customization -->
+        <js>
+            console.log('Extent Report Loaded');
+        </js>
+    </configuration>
+</extentreports>
